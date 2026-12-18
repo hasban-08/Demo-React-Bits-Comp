@@ -5,6 +5,7 @@ import tailwindcss from "@tailwindcss/vite";
 import wgslVitePlugin from "@vgpu/wgsl/loader-vite";
 
 export default defineConfig({
+  base: "/Demo-React-Bits-Comp/",
   plugins: [react(), tailwindcss(), wgslVitePlugin()],
   resolve: {
     alias: {
